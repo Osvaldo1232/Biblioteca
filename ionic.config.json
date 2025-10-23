@@ -1,0 +1,7 @@
+{
+  "name": "Biblioteca-Front",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
